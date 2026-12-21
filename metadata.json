@@ -1,0 +1,6 @@
+{
+  "name": "Apex Rush",
+  "description": "High-speed 3D highway arcade racing game with multiple cars, dynamic tracks, nitro boost, near-miss combos, and live 3D garage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
